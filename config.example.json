@@ -1,0 +1,17 @@
+{
+  "ollama_url": "http://localhost:11434/api/generate",
+  "model": "llama3.3:70b-instruct-q2_K",
+  "input_dir": "/mnt/scans",
+  "output_csv": "document_proposals.csv",
+  "max_chars": 1000,
+  "timeout": 600,
+  "file_limit": null,
+  "custom_categories": [
+    "property_a",
+    "property_b"
+  ],
+  "custom_directory_rules": {
+    "property_a": "Documents related to first property (mortgage, insurance, taxes, repairs)",
+    "property_b": "Documents related to second property (mortgage, insurance, taxes, repairs)"
+  }
+}
